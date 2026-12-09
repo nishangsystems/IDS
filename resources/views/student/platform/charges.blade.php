@@ -6,7 +6,7 @@
 <div class="py-3">
         <div class="alert alert-info">
             Dear Students, <br>
-            Please be informed that ID card production is completely FREE for all new students. However, returning students are required to make payment before their ID cards can be reprinted, in accordance with the school’s policies.<br><br>
+            Please be informed that all students are required to make payment before their ID cards can be printed.<br><br>
             Thank you for your understanding and cooperation.
 
             <div class="text-center mt-3">
