@@ -8,6 +8,16 @@
             Dear Students, <br>
             Please be informed that ID card production is completely FREE for all new students. However, returning students are required to make payment before their ID cards can be reprinted, in accordance with the school’s policies.<br><br>
             Thank you for your understanding and cooperation.
+
+            <div class="text-center mt-3">
+                <div class="mb-2" style="font-size: large;">If you have any payment issues, please DM us on WhatsApp.</div>
+                <a href="https://wa.me/237683411034"
+                   class="btn btn-warning"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <i class="fa fa-whatsapp" aria-hidden="true"></i> WhatsApp 237 683 411 034
+                </a>
+            </div>
         </div>
         @if ($year_id == null)
             <form method="get">
