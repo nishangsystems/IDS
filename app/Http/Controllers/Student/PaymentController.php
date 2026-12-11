@@ -34,10 +34,10 @@ class PaymentController extends Controller
         try {
             //code...
             $student = auth('student')->user();
-            if($student->admission_batch_id == Helpers::instance()->getCurrentAccademicYear()){
-                session()->flash('error', 'Only returning students are permitted to pay for thier ID cards');
-                return redirect()->route('student.home');
-            }
+            // if($student->admission_batch_id == Helpers::instance()->getCurrentAccademicYear()){
+            //     session()->flash('error', 'Only returning students are permitted to pay for thier ID cards');
+            //     return redirect()->route('student.home');
+            // }
             $school = \App\Models\School::first();
             $data['student'] = $student;
             $data['title'] = "Pay For ID Card";

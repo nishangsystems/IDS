@@ -29,13 +29,14 @@ class StudentCheck
             if ($student->admission_batch_id != null) {
                 // check if student has paid returning student ID card fee and redirect to pay if not done
                 if((($student->card_payment_year_id??null) != \App\Helpers\Helpers::instance()->getCurrentAccademicYear())){
+                    // abort(302, 'e don bad');
                     session()->flash('error', "All students are required to pay a sum of 2000 FCFA to obtain an ID card.");
                     return redirect(route('student.make_payment'));
                 }
             }else{
                 // redirect student to login as to capture the admission_batch_id
-                session()->flash('error', "Missing admission year data. Try to login again for the system to capture missing info");
                 session()->flush();
+                session()->flash('error', "Missing admission year data. Try to login again for the system to capture missing info");
                 return redirect(route('login'));
             }
             
