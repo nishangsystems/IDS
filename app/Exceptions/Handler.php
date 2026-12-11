@@ -38,6 +38,7 @@ class Handler extends ExceptionHandler
     //     });
 
         $this->renderable(function (\Exception $e) {
+            logger()->error($e);
             if ($e->getPrevious() instanceof \Illuminate\Session\TokenMismatchException) {
                 return redirect()->route('login');
             };
